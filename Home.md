@@ -5,22 +5,17 @@ Sistema desenvolvido para distribuição de arquivos de áudio criados na Escola
 Observar os perfis e permissões existentes
 *  Administrador
 *  Editor
-*  Usuário
+*  Todos
 
 ## Funcionalidades
 | Nome | Menu | Perfis|
 | ------|-----|-----|
-| Login (*keycloak*) |  | Todos |
-|  | Início | Todos |
-| [Liberar](Liberar) | Liberar | Administrador | 
-| [Delegar](Delegar) | Delegar | Administrador|
-| [Marcar](Marcar) | Marcar | Todos | 
-| [Sincronizar](Sincronizar) | Sincronizar | Administrador | 
-| [Relatórios](Relatórios)| Relatórios | Administrador | 
-| [Parâmetros](Parametros) | Parâmetros | Administrador| 
-|  | Ajuda > Release notes | Todos | 
-|  | Ajuda > Manual | Todos | 
-| Sair (*keycloak*) | Sair | Todos |
+| Exibir os podcasts favoritos |  | Todos |
+| [Exibir podcast novos](PodCast em novo) | | Todos | 
+| [Exibir podcast em andamento](PodCast em andamento) | | Todos  | 
+| [Exibir podcast baixados](PodCast baixados) | | Todos | 
+| [Exibir os canais do usuário](Meus canais) | Meus canais |  |
+
 
 ## Projeto
 * [Protótipo](https://marvelapp.com/663jge0/screen/63187605)
