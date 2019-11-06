@@ -10,10 +10,10 @@ Observar os perfis e permissões existentes
 ## Funcionalidades
 | Nome | Menu | Perfis|
 | ------|-----|-----|
-| Exibir os podcasts favoritos |  | Todos |
-| [Exibir podcast novos](PodCastNovo) | | Todos | 
-| [Exibir podcast em andamento](PodCastAndamento) | | Todos  | 
-| [Exibir podcast baixados](PodCastBaixados) | | Todos | 
+| Exibir os podcasts favoritos |  | |
+| [Exibir podcast novos](PodCastNovo) | | | 
+| [Exibir podcast em andamento](PodCastAndamento) | | | 
+| [Exibir podcast baixados](PodCastBaixados) | | | 
 | [Exibir os canais do usuário](MeusCanais) | Meus canais |  |
 
 
