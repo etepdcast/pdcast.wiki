@@ -11,10 +11,10 @@ Observar os perfis e permissões existentes
 | Nome | Menu | Perfis|
 | ------|-----|-----|
 | Exibir os podcasts favoritos |  | Todos |
-| [Exibir podcast novos](PodCast em novo) | | Todos | 
-| [Exibir podcast em andamento](PodCast em andamento) | | Todos  | 
-| [Exibir podcast baixados](PodCast baixados) | | Todos | 
-| [Exibir os canais do usuário](Meus canais) | Meus canais |  |
+| [Exibir podcast novos](PodCastNovo) | | Todos | 
+| [Exibir podcast em andamento](PodCastAndamento) | | Todos  | 
+| [Exibir podcast baixados](PodCastBaixados) | | Todos | 
+| [Exibir os canais do usuário](MeusCanais) | Meus canais |  |
 
 
 ## Projeto
