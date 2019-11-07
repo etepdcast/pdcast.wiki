@@ -15,6 +15,8 @@ Observar os perfis e permissões existentes
 | [Exibir podcast em andamento](PodCastAndamento) | | | 
 | [Exibir podcast baixados](PodCastBaixados) | | | 
 | [Exibir os canais do usuário](MeusCanais) | Meus canais |  |
+| [Realizar download](download) |  |  |
+
 
 
 ## Projeto
