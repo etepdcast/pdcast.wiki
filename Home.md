@@ -10,7 +10,7 @@ Observar os perfis e permissões existentes
 ## Funcionalidades
 | Nome | Menu | Perfis|
 | ------|-----|-----|
-| Exibir os podcasts favoritos |  | |
+| [Exibir os podcasts favoritos](ExibirPodcastsFavoritos) |   | |
 | Exibir podcast novos | | | 
 | Exibir podcast em andamento| | | 
 | Exibir podcast baixados| | | 
