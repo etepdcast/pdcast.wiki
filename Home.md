@@ -16,6 +16,11 @@ Observar os perfis e permissões existentes
 | Exibir podcast baixados| | | 
 | Exibir os canais do usuário | Meus canais |  |
 | [Realizar download](download) |  |  |
+| [Cadastro de canal](CadastroCanal) |  Meus canais > [+] |  |
+| [Cadastro de episódio](CadastroEpisodior) |  Meus canais > [Canal] > [Episódio] |  |
+
+
+
 
 
 
